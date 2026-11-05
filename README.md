@@ -27,6 +27,14 @@ To run anything yourself, see the ops manual: [`docs/dgx-spark-regolith-manual.m
 
 ---
 
+## Learn it with an AI tutor
+
+Clone the repo, open it in Claude Code, Codex, Cursor or any coding agent, and say **"run me through this"**. The agent follows [`AGENTS.md`](AGENTS.md): one chapter per session, with questions, predictions, and the recorded numbers and figures.
+
+**No GPU needed to follow along.** If you have a DGX Spark, it can walk you through the real runs too. Your progress lives in `state/progress.md` (git-ignored).
+
+---
+
 ## What's here
 
 | Path | What it does |

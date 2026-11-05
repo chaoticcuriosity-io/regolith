@@ -12,8 +12,12 @@ datasets/
 logs/
 __pycache__/
 *.pyc
-.claude/
+.claude/*
 CLAUDE.md
+# track the course pointer for agents (must come after the CLAUDE.md line to win)
+!.claude/CLAUDE.md
+# the learner's own progress file (the template is tracked)
+state/progress.md
 # re-include report embeds
 !docs/reports/assets/
 !docs/reports/assets/**
